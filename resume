@@ -1,0 +1,159 @@
+%-------------------------
+% Resume in Latex
+% Author: Shakra Shamim
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-8pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Mithun Singh} \\ \vspace{4pt}
+    \textbf{\Large \scshape } \\ \vspace{4pt}
+    \small \faPhone\ +91-9569464885 ~ 
+    \href{mailto:samarsingh9569@gmail.com}{\faEnvelope\ \underline{samarsingh9569@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/mithunsingh01/}{\faLinkedin\ \underline{LinkedIn}} ~
+     \href{https://github.com/Mithunsingh1}{\faGithub\
+     \underline{GitHub}}
+      \href{https://mithunsingh1.github.io/mithunsingh12/}{
+          \underline{Portfolio}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Career Objective}
+Driven Java Full Stack Developer aiming to design reliable, scalable, and user-centric applications using Java, Spring Boot, modern frontend technologies, and AI-assisted development tools. Seeking an opportunity to apply clean coding practices, problem-solving abilities, and cloud-ready, AI-enhanced development skills in a growth-oriented organization.
+
+%-----------SKILLS-----------
+\section{Skills}
+\textbf{Programming Languages:} Java(Core and Advanced), JavaScript,TypeScript, HTML, CSS  \\
+\textbf{Frameworks & Libraries:}  Spring Boot, Spring MVC, Spring Security, Hibernate, JPA, Thymeleaf \\
+\textbf{Frontend Tools:} Bootstrap, Tailwind CSS, AJAX, Fetch API\\
+\textbf{Backend & APIs:} RESTful APIs, JWT, OAuth2,JDBC, Microservices Architecture\\
+\textbf{DataBases:} MySQL, MongoDB,Redis(Basics)\\
+\textbf{DevOps & Tools:} Git, GitHub, Maven, Postman, Docker, CI/CD (GitHub Actions)\\
+\textbf{Cloud Platforms:}AWS (EC2, S3, RDS), Heroku, Railway,Netlify\\
+\textbf{Testing:}  JUnit, Mockito\\
+\textbf{AI Tools:}  ChatGPT, DeepSeek, Cursor\\
+\textbf{OS/Platforms:}  Windows,MacOS,Linux\\
+\textbf{Core CS Concepts:} Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Computer Science Fundamentals\\
+
+%-----------INTERNSHIP-----------
+\section{Achievements}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Web Development Internship – Labmentix Pvt. Ltd (Sep 2025 – Oct 2025)}{\href{https://drive.google.com/file/d/1zlSgZXQmGWrjDffrwhhRXZiTsYoxPJmN/view?usp=sharing}{
+          \underline{Link}}} 
+    {WEB DEVELOPMENT INTERN}{}
+    \resumeItemListStart
+      \resumeItem{Enhanced full-stack development skills by working on responsive UI design, RESTful API integration, backend logic implementation, database operations, code optimization, and collaborative development across multiple live project modules with consistency and dedication.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+  \resumeSubheading
+    {LeetCode DSA Achievement – 150+ Problems Solved (Ongoing)}{\href{https://drive.google.com/file/d/1zlSgZXQmGWrjDffrwhhRXZiTsYoxPJmN/view?usp=sharing}{
+          \underline{Link}}} 
+    {Core Topics Covered}{}
+    \resumeItemListStart
+      \resumeItem{
+Arrays · Strings · Linked Lists · Stacks · Queues · HashMap/HashSet · Trees · BST · Graphs (DFS/BFS) · Recursion · Backtracking · Dynamic Programming · Sliding Window · Two Pointers · Binary Search · Greedy Algorithms}
+\resumeItemListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+      {\textbf{Patient Medicine  Appointment Management System} 
+      { }}{ }
+      \resumeItemListStart
+        \resumeItem{Full-stack system built using Spring Boot backend, Thymeleaf UI, MySQL, and Spring Security (JWT) with secure login/registration, appointment scheduling, and medicine management.}
+        \resumeItem{Implemented role-based access, email notifications, REST APIs, and complete CRUD operations across frontend and backend layers}
+      \resumeItemListEnd
+  \resumeProjectHeading
+      {\textbf{Bus Ticket Booking Application} $|$ \emph{}}{ }
+      \resumeItemListStart
+        \resumeItem{Full-stack web application using Java, Spring Boot, MySQL, HTML/CSS/JS, JWT, enabling user login, route searching, real-time seat selection, and ticket booking.}
+        \resumeItem{Implemented REST APIs, secure role-based access, booking history, and transaction-safe data handling for reliable booking operations.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------AWARDS-----------
+\section{Certifications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Java Full-Stack Developer Course}{\href{https://drive.google.com/file/d/1UiJ-lWWXL1ApbyWwszWrdevUB3SkDZoC/view?usp=sharing}{
+          \underline{Link}}} 
+    {GUVI-HCL(IITM Incubated, in collaboration with HCL Google for Education)}{}
+    \resumeItemListStart
+      \resumeItem{Successfully completed an industry-recognized Full-Stack Development program spanning Java, Spring Boot, REST APIs, MySQL, and front-end technologies. (Dec 2024 – Feb 2025)}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {B.Tech. Computer Science  Engineering}{Graduated: 2022-2026}
+    {Shanti Institute Of Technology,Meerut(AKTU,Lucknow)}{CGPA: 7.8 / 10}
+\resumeSubHeadingListEnd
+
+\end{document}
